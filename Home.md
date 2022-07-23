@@ -2,4 +2,5 @@ Welcome to the My _Physics Book_ wiki!
 
 Notes:
 
+- 本库发布我所有各种水平的物理笔记。
 - 只有共有仓库才支持Wiki.
